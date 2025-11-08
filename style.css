@@ -1,0 +1,40 @@
+*{
+    padding:0;
+    margin:0;
+}
+body{
+    background-color: royalblue;
+}
+.container_morty{
+    background-color: royalblue;
+    /* height: 100vh; */
+    
+    display:flex;
+    gap:20px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.eblan_img{
+    width: 50px;
+    height: 50px;
+    border:solid 2px white;
+}
+.loader{
+    font-size: 60px;
+    color:white;
+}
+iframe{
+   /* transform:scale(0.4) */
+   
+    width: 400px; /* ширина */
+    height: 225px; /* высота */
+    /* max-width: 100%; */
+
+
+}
+.arsen{
+    display:flex;
+    flex-direction: column;
+    gap:40px
+}
